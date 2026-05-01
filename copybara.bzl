@@ -110,7 +110,7 @@ copybara = rule(
         ),
         "_copybara": attr.label(
             allow_files = True,
-            default = "@com_github_google_copybara//java/com/google/copybara",
+            default = "@rules_copybara//:copybara",
         ),
     },
     executable = True,
@@ -201,11 +201,11 @@ copybara_move_commits = rule(
         ),
         "_copybara": attr.label(
             allow_files = True,
-            default = "@com_github_google_copybara//java/com/google/copybara",
+            default = "@rules_copybara//:copybara",
         ),
         "_tmpl": attr.label(
             allow_single_file = True,
-            default = "//:push.bara.sky.tmpl",
+            default = "@rules_copybara//:push.bara.sky.tmpl",
         ),
     },
     executable = True,
@@ -285,11 +285,11 @@ copybara_move_github_pr = rule(
         ),
         "_copybara": attr.label(
             allow_files = True,
-            default = "@com_github_google_copybara//java/com/google/copybara",
+            default = "@rules_copybara//:copybara",
         ),
         "_tmpl": attr.label(
             allow_single_file = True,
-            default = ":pr.bara.sky.tmpl",
+            default = "@rules_copybara//:pr.bara.sky.tmpl",
         ),
     },
     executable = True,
