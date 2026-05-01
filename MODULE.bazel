@@ -1,11 +1,17 @@
 module(
     name = "rules_copybara",
-    repo_name = "rules_copybara"
+    version = "2.0.0",
 )
 
-copybara_config_ext = use_extension("//:extensions.bzl", "copybara_config_extension")
-copybara_config_ext.version(version = "6cd6432036fd47ba13737aa2ab3703ebf7a8a8cb")
-copybara_config_ext.sha256(sha256 ="6601b287c39a08eb5c6e5ed15c920ed2bfeb9140220190ef29c117f2abe5b55d" )
+bazel_dep(name = "bazel_skylib", version = "1.8.2")
+bazel_dep(name = "rules_java", version = "8.16.1")
 
-copybara_dependency_ext = use_extension("//:extensions.bzl", "copybara_dependency_extension")
+copybara_config_ext = use_extension("//:config_extension.bzl", "copybara_config_extension")
+copybara_config_ext.config(
+    sha256 = "725570e54adc39341215fd0880c039bc75f7033b500aba10fad703e1a659a8c7",
+    version = "v20251006",
+)
+use_repo(copybara_config_ext, "com_github_rules_copybara_config")
+
+copybara_dependency_ext = use_extension("//:dependency_extension.bzl", "copybara_dependency_extension")
 use_repo(copybara_dependency_ext, "com_github_google_copybara")

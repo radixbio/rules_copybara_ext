@@ -1,0 +1,6 @@
+common --enable_bzlmod
+common --enable_workspace=false
+
+common --java_runtime_version=remotejdk_25
+common --tool_java_language_version=25
+common --tool_java_runtime_version=remotejdk_25
