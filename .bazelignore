@@ -1,4 +1,0 @@
-bazel-out
-bazel-bin
-bazel-testlogs
-bazel-rules_copybara
