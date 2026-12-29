@@ -4,12 +4,11 @@ A Bazel rule that wraps [[github:google/copybara][Copybara]], a google-built too
 * Installation
 Add this to your =MODULE.bazel= file:
 #+begin_src python
-bazel_dep(name = "rules_copybara", version = "2.0.0")
+bazel_dep(name = "rules_copybara", version = "2.0.1")
 archive_override(
     module_name = "rules_copybara",
-    integrity = "sha256-HBKdNxH9qRoHqK1vQ1zgio8laNlqLx5h+aJOI6+cSjU=",
-    strip_prefix = "rules_copybara_ext-2.0.0",
-    urls = ["https://github.com/radixbio/rules_copybara_ext/archive/refs/tags/v2.0.0.tar.gz"],
+    strip_prefix = "rules_copybara_ext-2.0.1",
+    urls = ["https://github.com/radixbio/rules_copybara_ext/archive/refs/tags/v2.0.1.tar.gz"],
 )
 
 # Configure copybara version
